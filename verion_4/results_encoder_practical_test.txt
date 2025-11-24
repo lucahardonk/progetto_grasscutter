@@ -1,0 +1,27 @@
+test encoders calibration
+
+in 400cm le seguenti medie:
+
+349
+352
+353
+355
+351
+353
+354
+353
+352
+349
+353
+350
+351
+349
+350
+353
+350
+351
+355
+
+media 352 in 400 cm
+
+88 steps per metro
