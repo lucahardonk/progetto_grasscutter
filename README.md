@@ -1,6 +1,6 @@
 # Progetto Grasscutter: Autonomous Lawn Mower Prototype
 
-My first real robotics project: a wheeled robot meant to mow the lawn by itself, built before university with car wiper motors, lead batteries and an Arduino.
+My first real robotics project: a wheeled robot meant to mow the lawn by itself.
 
 ![Type: Personal experiment](https://img.shields.io/badge/Type-Personal%20experiment-blue)
 ![Status: Unfinished](https://img.shields.io/badge/Status-Unfinished-red)
@@ -25,11 +25,13 @@ My first real robotics project: a wheeled robot meant to mow the lawn by itself,
 <a id="project-description"></a>
 ## 🎯 Project Description
 
+I built this robot before university, with car wiper motors, lead batteries and an Arduino.
+
 Keeping the lawn mowed was my job at home, so I wanted to **automate boring stuff**. This project is my way of doing it, and it's why I'm so interested in robotics.
 
 The robot went through many stages: a **belt drive that wasn't effective**, a **frame that wasn't square**, so the robot turned on its own... All great learning experiences, mostly about **how software can compensate for hardware defects**.
 
-The project **never entered service**: I didn't finish it in time for summer, then I moved out for college and my parents bought an off-the-shelf mower. This was still before university, and before AI took over coding.
+The project **never entered service**: I didn't finish it in time for summer, then I moved out for college and my parents bought an off-the-shelf mower. This was before AI took over coding.
 
 <a id="operation"></a>
 ## ⚙️ How It Works
@@ -97,3 +99,4 @@ The project **never entered service**: I didn't finish it in time for summer, th
 ## 👤 Authors and Contributions
 
 - **Luca Hardonk** designed, built and programmed the robot.
+- **Nicola Bodei**, coworker on the project.
